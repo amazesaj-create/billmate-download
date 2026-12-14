@@ -11,4 +11,4 @@ Not sure which? Apple menu > About This Mac. "Chip: Apple M…" means arm64; "Pr
 
 First open: drag BillMate into Applications and open it. If macOS says it can't verify the developer, go to System Settings > Privacy & Security, scroll down, and click **Open Anyway** next to BillMate. You only do this once.
 
-Or use BillMate in your browser: https://billmate-bgv7.onrender.com
+Or use BillMate in your browser: https://billmate.shop
